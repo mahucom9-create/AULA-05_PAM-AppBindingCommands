@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="AppBindingCommands/AppBindingCommands.csproj" />
+  <Project Path="AppBindingCommands/AppBindingCommands.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>
